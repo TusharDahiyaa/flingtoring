@@ -1,0 +1,266 @@
+@import "tailwindcss";
+
+:root {
+  --bg-from: #fff7f0;
+  --bg-via: #fffaf6;
+  --bg-to: #ffffff;
+  --ink: #31261f;
+  --muted: #6b5d56;
+  --brand-1: #d94f70;
+  --brand-2: #f08a5d;
+  --brand-3: #f6bd60;
+  --line: #edd9cc;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: var(--ink);
+  font-family: "Avenir Next", "Segoe UI", sans-serif;
+  background:
+    radial-gradient(circle at 0% 0%, #ffe4d2 0%, transparent 40%),
+    radial-gradient(circle at 100% 10%, #ffddeb 0%, transparent 38%),
+    linear-gradient(180deg, var(--bg-from), var(--bg-via) 35%, var(--bg-to));
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.site-shell {
+  @apply min-h-screen;
+}
+
+.container {
+  width: min(1120px, 92vw);
+  margin: 0 auto;
+}
+
+.section {
+  @apply py-14 md:py-20;
+}
+
+.section-tight {
+  @apply pt-0;
+}
+
+.section-title {
+  @apply mb-3 font-serif text-4xl leading-tight md:text-5xl;
+}
+
+.section-subtitle {
+  @apply max-w-3xl text-base leading-relaxed md:text-lg;
+  color: var(--muted);
+}
+
+.site-header {
+  @apply sticky top-0 z-30 border-b backdrop-blur-md;
+  border-color: var(--line);
+  background: color-mix(in oklab, white 86%, #fff1e8);
+}
+
+.header-inner {
+  @apply flex min-h-[72px] items-center justify-between gap-4;
+}
+
+.brand {
+  @apply font-serif text-2xl leading-none tracking-wide;
+}
+
+.nav-scroll {
+  @apply flex max-w-[64vw] items-center gap-2 overflow-x-auto py-1 md:max-w-none md:gap-3;
+}
+
+.nav-link {
+  @apply rounded-full px-3 py-2 text-xs font-semibold uppercase tracking-[0.12em] transition-colors md:text-sm;
+  color: var(--muted);
+}
+
+.nav-link:hover {
+  color: var(--ink);
+  background: color-mix(in oklab, white 55%, #ffe2d0);
+}
+
+.btn {
+  @apply inline-flex items-center justify-center rounded-full px-5 py-3 text-sm font-semibold tracking-wide transition-transform;
+}
+
+.btn:hover {
+  @apply -translate-y-0.5;
+}
+
+.btn-primary {
+  @apply text-white shadow-lg;
+  background: linear-gradient(120deg, var(--brand-1), var(--brand-2), var(--brand-3));
+}
+
+.btn-secondary {
+  @apply border;
+  border-color: var(--line);
+  background: linear-gradient(130deg, #ffffff, #fff2e8);
+}
+
+.hero {
+  @apply py-12 md:py-16;
+}
+
+.hero-grid {
+  @apply grid items-center gap-8 md:grid-cols-2;
+}
+
+.eyebrow {
+  @apply mb-4 text-xs font-semibold uppercase tracking-[0.17em];
+  color: var(--brand-1);
+}
+
+.hero-title {
+  @apply mb-4 max-w-xl font-serif text-4xl leading-tight md:text-6xl;
+}
+
+.hero-copy {
+  @apply mb-7 max-w-2xl text-base leading-relaxed md:text-lg;
+  color: var(--muted);
+}
+
+.hero-actions {
+  @apply flex flex-wrap gap-3;
+}
+
+.hero-image {
+  @apply overflow-hidden rounded-3xl border shadow-xl;
+  border-color: var(--line);
+}
+
+.hero-image img {
+  @apply h-[320px] w-full object-cover md:h-[520px];
+}
+
+.grid-3 {
+  @apply grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-3;
+}
+
+.grid-2 {
+  @apply grid grid-cols-1 gap-4 md:grid-cols-2;
+}
+
+.photo-card {
+  @apply h-full overflow-hidden rounded-2xl border;
+  border-color: var(--line);
+  background: linear-gradient(170deg, #ffffff, #fff4eb);
+}
+
+.photo-card img {
+  @apply h-64 w-full object-cover;
+}
+
+.photo-caption {
+  @apply p-4 text-sm;
+  color: var(--muted);
+}
+
+.card {
+  @apply flex h-full flex-col rounded-2xl border p-5 shadow-lg;
+  border-color: var(--line);
+  background: linear-gradient(165deg, #ffffff, #fff4ec 68%, #fff1f7);
+}
+
+.card h3 {
+  @apply mb-3 font-serif text-3xl leading-tight;
+}
+
+.card p {
+  @apply mb-4 text-base leading-relaxed;
+  color: var(--muted);
+}
+
+.quote {
+  @apply mb-3 font-serif text-3xl leading-tight;
+}
+
+.meta {
+  @apply text-sm font-semibold;
+  color: var(--muted);
+}
+
+.form-wrap {
+  @apply rounded-3xl border p-6 shadow-xl;
+  border-color: var(--line);
+  background: linear-gradient(165deg, #ffffff, #fff5ee);
+}
+
+.form-grid {
+  @apply grid grid-cols-1 gap-3 md:grid-cols-2;
+}
+
+.form-field,
+textarea {
+  @apply w-full rounded-xl border px-4 py-3 text-base outline-none transition;
+  border-color: var(--line);
+  background: #fffcf9;
+}
+
+.form-field:focus,
+textarea:focus {
+  border-color: var(--brand-2);
+  box-shadow: 0 0 0 3px color-mix(in oklab, var(--brand-2) 25%, white);
+}
+
+textarea {
+  @apply min-h-32 resize-y;
+}
+
+.full {
+  @apply md:col-span-2;
+}
+
+.status {
+  @apply mt-3 text-sm font-medium;
+}
+
+.status.success {
+  @apply text-emerald-700;
+}
+
+.status.error {
+  @apply text-rose-700;
+}
+
+.cta-band {
+  @apply rounded-3xl border p-8;
+  border-color: var(--line);
+  background: linear-gradient(130deg, #ffd9c0, #ffd6e9);
+}
+
+.list {
+  @apply m-0 space-y-1 pl-5 text-sm leading-relaxed md:text-base;
+  color: var(--muted);
+}
+
+.site-footer {
+  @apply mt-16 border-t py-10;
+  border-color: var(--line);
+  background: linear-gradient(180deg, #fff7f1, #ffffff);
+}
+
+.footer-grid {
+  @apply grid grid-cols-1 gap-6 md:grid-cols-3;
+}
+
+.small {
+  @apply text-sm leading-relaxed;
+  color: var(--muted);
+}
