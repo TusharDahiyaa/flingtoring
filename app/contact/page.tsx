@@ -32,8 +32,12 @@ export default function ContactPage() {
             </p>
             <p>
               <strong>Instagram:</strong>{" "}
-              <a href={contactDetails.instagram} target="_blank" rel="noreferrer">
-                @flingtoringweddings
+              <a
+                href={contactDetails.instagram}
+                target="_blank"
+                rel="noreferrer"
+              >
+                @flingtoring
               </a>
             </p>
             <p>
