@@ -55,9 +55,9 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, "max-image-preview": "large" },
   },
   icons: {
-    icon: "/flingtoringlogo.png",
-    shortcut: "/flingtoringlogo.png",
-    apple: "/flingtoringlogo.png",
+    icon: "/flingtoringlogo.webp",
+    shortcut: "/flingtoringlogo.webp",
+    apple: "/flingtoringlogo.webp",
   },
 };
 

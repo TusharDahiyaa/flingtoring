@@ -37,7 +37,7 @@ export function SiteHeader() {
           {/* Logo hidden on mobile, visible from tablet up */}
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/flingtoringlogo.png"
+            src="/flingtoringlogo.webp"
             alt=""
             className="header-logo"
             style={{

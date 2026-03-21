@@ -27,7 +27,7 @@ export function SiteFooter() {
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/flingtoringlogo.png"
+                src="/flingtoringlogo.webp"
                 alt=""
                 style={{
                   height: "38px",
